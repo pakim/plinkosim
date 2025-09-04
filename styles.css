@@ -1,0 +1,120 @@
+:root {
+  /* Background */
+  --bg-dark: #121212;
+
+  /* Light wood tones */
+  --wood-1: #d2b48c;
+  --wood-2: #deb887;
+  --wood-3: #f5deb3;
+  --wood-4: #eecfa1;
+
+  /* Board interior */
+  --board-bg: #eeeeee;
+
+  /* UI */
+  --drawer-bg: #2a2a2a;
+  --drawer-text: #f1f1f1;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-dark);
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+/* Plinko Canvas */
+.plinko-board {
+  display: block;
+  background-color: var(--board-bg);
+  border-radius: 12px;
+  border: 18px solid transparent;
+  border-image: linear-gradient(
+    135deg,
+    var(--wood-1),
+    var(--wood-2),
+    var(--wood-3),
+    var(--wood-4)
+  ) 1;
+  box-shadow: 
+    inset 2px 2px 4px rgba(255, 255, 255, 0.3),
+    inset -2px -2px 6px rgba(0, 0, 0, 0.4),
+    0 4px 15px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+
+/* Settings Button */
+.settings-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: var(--drawer-bg);
+  border: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--drawer-text);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  transition: background 0.2s;
+}
+
+.settings-btn:hover {
+  background: #3a3a3a;
+}
+
+/* Drawer */
+.drawer {
+  position: absolute;
+  top: 60px;
+  left: -220px;
+  width: 220px;
+  background: var(--drawer-bg);
+  color: var(--drawer-text);
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  transition: left 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+}
+
+.drawer.open {
+  left: 15px;
+}
+
+.drawer h3 {
+  margin-top: 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+.option-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.option-row label {
+  font-size: 12px;
+  margin-bottom: 2px;
+  font-family: 'Inter', sans-serif;
+}
+
+.option-row input {
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+}
+
+@media (max-width: 500px) {
+  .plinko-board {
+    width: 100vw;
+    height: calc(90vw * 1.5);
+  }
+}

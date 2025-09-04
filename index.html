@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plinko Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="assets/images/favicon.ico.png" type="image/x-icon">
+
+    <!-- Material Icon -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=tv_options_edit_channels"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Settings Button -->
+    <button class="settings-btn">
+      <span class="material-symbols-outlined">tv_options_edit_channels</span>
+    </button>
+
+    <!-- Drawer -->
+    <div class="drawer">
+      <h3>Plinko Options</h3>
+      <form class="options-form">
+        <div class="option-row">
+          <label>Option 1</label><input type="text" name="option1" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 2</label><input type="text" name="option2" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 3</label><input type="text" name="option3" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 4</label><input type="text" name="option4" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 5</label><input type="text" name="option5" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 6</label><input type="text" name="option6" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 7</label><input type="text" name="option7" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 8</label><input type="text" name="option8" maxlength="10" placeholder="Enter text" />
+        </div>
+        <div class="option-row">
+          <label>Option 9</label><input type="text" name="option9" maxlength="10" placeholder="Enter text" />
+        </div>
+      </form>
+    </div>
+
+    <!-- Canvas -->
+    <canvas class="plinko-board" width="500" height="750"></canvas>
+
+    <script src="script.js"></script>
+  </body>
+</html>
